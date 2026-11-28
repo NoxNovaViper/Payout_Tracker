@@ -7518,5 +7518,15 @@
     "matched_query": "police shooting settlement family million",
     "status": "needs_review",
     "detected_at": "2026-11-27T07:02:15.744208Z"
+  },
+  {
+    "id": "d4bace09fc",
+    "headline": "$3M Settlement in Lawsuit Over 2021 Officer Involved Shooting - KWWL",
+    "detected_amount": 3000000,
+    "source_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPVFBEM0FGQVR1Z1RROVFRQXJ5RmQtTmNDeDRPSGd1bW55dGZaMjBFN0RqZ1cxZ25QUlMzZWRHQ2Z6R05iSjRMcDBCd05WUmU5VTBVZnZONXlsMENfbngwOWNsaVRMZ3p4QWpUSUlpdG9SR1ZkQzJQRW1SYlRIb3Fvbkhob3FLZVRvbHZRaEZGb0tUWi10NlhobDdZSXdUR1o2Rmk2MWdfb1JYTGlrbGtubVVWTmxVWW1HYmxFbHh5bkZseHItTlB4MlE2UnAyckZOYTMtSFJSc2NoZDh1dG1MWTlR?oc=5",
+    "published": "Wed, 09 Sep 2026 03:22:44 GMT",
+    "matched_query": "police shooting settlement family million",
+    "status": "needs_review",
+    "detected_at": "2026-11-28T19:37:19.844184Z"
   }
 ]
