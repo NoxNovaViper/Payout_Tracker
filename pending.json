@@ -7528,5 +7528,15 @@
     "matched_query": "police shooting settlement family million",
     "status": "needs_review",
     "detected_at": "2026-11-28T19:37:19.844184Z"
+  },
+  {
+    "id": "839e964c34",
+    "headline": "Austin approves $1.75 million settlement in lawsuit over police conduct during 2020 protests - Austin Monitor",
+    "detected_amount": 1750000,
+    "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSlQxSUFZbWJVSVNjQ25pQ3RsTkZxcWRLeXdWYWVJODR2enphRHY3cmNYcWVqRkYxa0hzUEtwTVlCRzlCQi1aeEhzMlJSamVfNDNIUlFZWENTOGdnakprcjZ5R2hiSnNVQ1Q3OWRKWFc0UU9WdXpBMEpxODhIckFiSU5pWW9UT3BoQ0lXalloalBJSlhNS3VDUDNxUVE1V25kTFFwTk9LbnFfQ1F6dkw4YVhELVJWRnkxdGNsODI2WHk1dkhiTUxLdTBsWW80MkU?oc=5",
+    "published": "Mon, 31 Oct 2022 07:00:00 GMT",
+    "matched_query": "city council approves police misconduct settlement",
+    "status": "needs_review",
+    "detected_at": "2026-11-29T19:59:25.992131Z"
   }
 ]
