@@ -7538,5 +7538,35 @@
     "matched_query": "city council approves police misconduct settlement",
     "status": "needs_review",
     "detected_at": "2026-11-29T19:59:25.992131Z"
+  },
+  {
+    "id": "643e774fe9",
+    "headline": "Facing $20 million more in police settlements, Chicago aldermen ask: How do we pay? - Chicago Tribune",
+    "detected_amount": 20000000,
+    "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRFJBTTRmbEZ5eFZsRXd1MkR3UC01bmZmQndLWGhjRFF5TlczRXVXM1I3dVhfZ1ViTlpISXgxUE9LR0ZZdUxaa0ZrdzhtNnNnRGs3RDEzZXRUT0dHZzBIZWVmZEM1QnVBRFprS3lUYVRTMjR0eVlhU3dGMkxwVmJoVUJ2R1o?oc=5",
+    "published": "Mon, 30 Nov 2026 21:41:47 GMT",
+    "matched_query": "police settlement million lawsuit",
+    "status": "needs_review",
+    "detected_at": "2026-12-01T01:14:57.313039Z"
+  },
+  {
+    "id": "32403e9762",
+    "headline": "Jazmir Tucker: Akron fires police officer, reaches $4.8M settlement with teen\u2019s family - FOX 8 News",
+    "detected_amount": 4800000,
+    "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTUtCSnNlb1FObVZUbUdDN1FIOHZuWGNOVmR5aHNITEQzc3R5WUhTWGU2a0g4RE9nUF9GNFlrUDBsNHZnWU9WNE0yMzBDU3J2bDBMOG9teWM0N0xfTGFPN2JxNjFNR0lVV3Nwb1B3dFlZcFA3WDRMelpGRmNzaGEzNWhqbFQtd3FmMTJhQlpReEk1Qnkzcy1RdlJWSFBBa0luNG8yQWk0Vlc?oc=5",
+    "published": "Fri, 14 Aug 2026 07:00:00 GMT",
+    "matched_query": "police shooting settlement family million",
+    "status": "needs_review",
+    "detected_at": "2026-12-01T01:15:02.566737Z"
+  },
+  {
+    "id": "9a0b0275b0",
+    "headline": "Facing $20 million more in police settlements, Chicago aldermen ask: How do we pay? - Yahoo",
+    "detected_amount": 20000000,
+    "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWWdOQi1xS05MVWZ0V1BYUEZGVjltdU5QUy1Vc0hpdmZxMTlrWmRCZnhZUmItRVVua0xkeUoyOUdjQ1BfaVV1dUVsYl9LeDJSUlFNZ2lvZ2hqZXNsdVA3VHlxY2Z1X1I1dHJ4TFBZUFBjMjlBUzhpdm02RXVPYmhQV2pObnVPbEZYMkZiekE2TURkYjA?oc=5",
+    "published": "Mon, 30 Nov 2026 22:30:00 GMT",
+    "matched_query": "wrongful arrest settlement police million",
+    "status": "needs_review",
+    "detected_at": "2026-12-01T01:15:06.096164Z"
   }
 ]
