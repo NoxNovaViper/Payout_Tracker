@@ -7568,5 +7568,65 @@
     "matched_query": "wrongful arrest settlement police million",
     "status": "needs_review",
     "detected_at": "2026-12-01T01:15:06.096164Z"
+  },
+  {
+    "id": "0b32ef3028",
+    "headline": "Finance Committee delays vote on $20.7M in proposed Chicago police misconduct settlements - Chicago Sun-Times",
+    "detected_amount": 20700000,
+    "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNeHRPcjR5OGl5eFE1Z1RZQ2xpWnFseUc5VTc0RjZHSFVkak9VdDY3X0dtZ29TSmRkdHI0eGxWUmdNa2hHcjdxeHdhY1QwVG1vYlZDTWVHZmRLNzNFYmZRYlBiWjl6WTlNTEswLXppSHp6UlJ3RUFESDRrNGotakp4TXdVTHpvXzVuS2JhRFFwdDE5RWc5bkJSNHBLWlJyUDJyOF9NaXJpSjBOR2ZNdnQwdzNRcWpzc3pPWmJHemtNUjBmYmZLclBYcm0ybmFwcGNjeEtfWThB?oc=5",
+    "published": "Mon, 30 Nov 2026 22:20:00 GMT",
+    "matched_query": "city council approves police misconduct settlement",
+    "status": "needs_review",
+    "detected_at": "2026-12-02T10:15:46.294123Z"
+  },
+  {
+    "id": "47f6b5dca5",
+    "headline": "Family of autistic man paralyzed in Baltimore County police shooting files $50 million lawsuit - The Baltimore Banner",
+    "detected_amount": 50000000,
+    "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQ294Z2drZ1NucE15aGJDVHZfcTIyZS1wUlFpb2lFZnBvMktEVFFOM29BM0IzM0NFbHVyVU5jaGpGcExHc2Z4S2w1U1hEWHE1VUw0YVNtSk9LMEVVUnNSUE9UYUZjOVo1SUJSY1JtUXdsa1F3TnYwSzJuNnk0OGN4RGJEeDZQd25sNlF5eGVnQVhFUkxwOTdBYzQwMUsxYXE0X2VXakpwY083NmxPT3hsZ0pwNk1JZTU5MHZQbzFPTEViVEF2aExOa2pCSDFPa0NEQ25kQQ?oc=5",
+    "published": "Tue, 01 Dec 2026 21:58:00 GMT",
+    "matched_query": "police shooting settlement family million",
+    "status": "needs_review",
+    "detected_at": "2026-12-02T10:15:49.406999Z"
+  },
+  {
+    "id": "fd6cb64c1f",
+    "headline": "Lawsuit for over $50 million filed after autistic man left paralyzed from police shooting - WBFF",
+    "detected_amount": 50000000,
+    "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeEZWV2EtWXlwYkhlejFDUVVwRUhxNUdvek42OTg3NlktZ3E0aFkyNTl6WlhhQkhuVVNnUVFIZ3huTDlWMjR3SnNoNHNFbkhXR1FjUlpCWWtIVklMWUFlaG5EbmI1cDFvUzdwRGNfTmEzUEFyNzdDNXk1akI4Yi1tVl9CMEc4LWdkcklNbmw4bXY5LXlNWlE?oc=5",
+    "published": "Tue, 01 Dec 2026 17:38:14 GMT",
+    "matched_query": "police shooting settlement family million",
+    "status": "needs_review",
+    "detected_at": "2026-12-02T10:15:49.407017Z"
+  },
+  {
+    "id": "ff4f54aee9",
+    "headline": "Baltimore County man with autism paralyzed in police shooting files $50 million lawsuit - CBS News",
+    "detected_amount": 50000000,
+    "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQnZyNGQtQU5BR0pMTklfS2xTb0FsTlhtS1lZSmw1YUNKOUVDelpvdko1Y3M3UkhwS0VENVlta1FYZWJ0V0ZNaE51UU16NXUzWGhzNk5CQVpxLU01eWZrNHFHdFAwOHBUMWpPRVZ5S0Q0b1pqUzFvdllacU1xOXhmOGJVcHFHZG5GdnZzdWV0YkwxYURsVk5FdS1JVkdoM3Nk?oc=5",
+    "published": "Wed, 02 Dec 2026 00:01:00 GMT",
+    "matched_query": "police shooting settlement family million",
+    "status": "needs_review",
+    "detected_at": "2026-12-02T10:15:49.407023Z"
+  },
+  {
+    "id": "14ccd55529",
+    "headline": "Lawsuit seeks over $50 million after Baltimore County Police shooting - Baltimore Sun",
+    "detected_amount": 50000000,
+    "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONGFKbmJGYlcxdDlMdlRZTEhScnhmeEVsYUNtRmdTOGtYcjg5d2pHYlkxOHZMS1dvbUJyU0M5M0l3XzhnM25BY2ZZNFkxZkhmMnc3VXktbGdkOWZCVi1qZWhVMmppQ21CeVpjWXd0R1hWQ3hFdWZoX2dKcHlPdThiRzMtYTZWTGw4WU5iNGNRampQOV95VmFjVk96QjFxRkU2VXltWU1VU0FhV2ZHaWc?oc=5",
+    "published": "Wed, 02 Dec 2026 00:25:53 GMT",
+    "matched_query": "police shooting settlement family million",
+    "status": "needs_review",
+    "detected_at": "2026-12-02T10:15:49.407030Z"
+  },
+  {
+    "id": "e8394a6c35",
+    "headline": "Lawsuit for over $50 million filed after autistic man left paralyzed from police shooting - WBFF",
+    "detected_amount": 50000000,
+    "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQV3JMYXc5RW44ZTN1dHVfN0N6RW9HYWg5Mlg0V29KVDVqTmI4Z2RTdUkxTlNadmxnYy01dFVXRW9DUW9VYUd5eXUxZ2ZnUWtObHFNODdJOUtGb2NENGJlN01tNUF4aEN4VTdYcXVDSEItZEtQX3FPbXVXTzMxRndaXzc5MUZ4S0xkYzZHYzctQUNKSFROTFlqN0syYktsV0lRSno0VVpYdWZZTzA?oc=5",
+    "published": "Tue, 01 Dec 2026 21:35:42 GMT",
+    "matched_query": "police shooting settlement family million",
+    "status": "needs_review",
+    "detected_at": "2026-12-02T10:15:49.407035Z"
   }
 ]
