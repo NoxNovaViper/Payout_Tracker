@@ -7628,5 +7628,45 @@
     "matched_query": "police shooting settlement family million",
     "status": "needs_review",
     "detected_at": "2026-12-02T10:15:49.407035Z"
+  },
+  {
+    "id": "247313ba8f",
+    "headline": "Chandler approves $500,000 settlement after police mistake Coolidge man for wanted suspect - 12News",
+    "detected_amount": 500000,
+    "source_url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNVjRZck9pMXRKMFZNMEp5SEVJY0l3NlY3ZHRzU3BPeS1DUHEtVGRMMXdZYXZkdlBhSlV1M3RoU1ZaTGxhTENmTVIzTFhzQUFiVmR5WmhReGQ0V0x4N1pqaHdmZktqU2xDWUViQlZKbmlXM0FnbWlnZWN0UzN3U0dtaXVrZG9CNkZNOEJ5Nm5XMXpkMmNOTkdzQi1fOTdWbzFqYjN1b3hsb0pSMUYxRkpVT2hQbHVGN2dtLWVhODVrclp2NHJfSkx2eGIzMW54OUZZUExQMTdTb3hrQkc2TlRrM3ptT1p3RE5NR18zclhjMGFQdU41RXpLWEMzWnVLWXM?oc=5",
+    "published": "Thu, 03 Dec 2026 05:35:00 GMT",
+    "matched_query": "wrongful conviction settlement police million",
+    "status": "needs_review",
+    "detected_at": "2026-12-03T14:35:51.080983Z"
+  },
+  {
+    "id": "14743b1a89",
+    "headline": "Chicago Taxpayers Spent $280M to Resolve Police Misconduct Lawsuits from 2019 to 2023: Analysis - WTTW News",
+    "detected_amount": 280000000,
+    "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMmlRZzhjeGxQUTNJTzFkZTVQRzVGa2E4OFFSSmdfa3JTMFRSbS1wTF93MDI3b0hCU2FISV9OdGZIdy14Z2N5YTZQV2J2SnFrSXRkaXNyRUd5YXpHaVFkclItV2hndDBKcmJpZjNBaEpsSnk4Z29TZjBFMm5za1hVak9EY010aTRNdzdBdjRXNGpBY1g3M0RPOTlmazktdzh1OWFLQS1CNUNBcEZTZ0JkMVd3TVBtZw?oc=5",
+    "published": "Mon, 31 Jul 2023 07:00:00 GMT",
+    "matched_query": "wrongful arrest settlement police million",
+    "status": "needs_review",
+    "detected_at": "2026-12-03T14:35:55.942528Z"
+  },
+  {
+    "id": "5a7ed10188",
+    "headline": "Chicago police misconduct payouts topped $50 million in 2014 - The Chicago Reporter",
+    "detected_amount": 50000000,
+    "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd1p5TS1Gemd1eXVxRThqVzVRUDZmTUdsSGxCUi1kVjRqNkVjVFRNRWF3SldsRG1MdlB5Ny1vNVFUMzJZa0VNUjJWZC1OX0ZDZEN2V1AwYU5CbWpIX0lZMDNhRWxwdDJ4T0hIY2hCeGFZMmk1VmpZZVA5ZWphQnhYUFpyam9wX1FzNUNMMTd3Y3RsSHFId2c?oc=5",
+    "published": "Wed, 25 Feb 2015 08:00:00 GMT",
+    "matched_query": "wrongful arrest settlement police million",
+    "status": "needs_review",
+    "detected_at": "2026-12-03T14:35:55.942553Z"
+  },
+  {
+    "id": "40ee8f76b0",
+    "headline": "Supervisors approve $6.5 million settlement in fatal deputy shooting at Carson gas station - Daily Breeze",
+    "detected_amount": 6500000,
+    "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOHl4ZUp0QU1PUU9mbUZRV2JXS3ctdWJHbVkyeHZ0OTRlcks5WVZibXdiZDhTYXJUVTZhOHljZXVTV0lZYjR1emU1bGVKTGxwQmJpSl8tY0EwZzFCVV80MVNQc2FOOWljZmp0OW41U3d6ZkIydzJqa2U1ZFczTDltcTk4ZFJ0eThpeS0wOGlyMVdLQ01BUjZnd3NVek11V09FbjByNHNKNm5LTmZybFRLM3pXOFBUMWVDTld3aTlZY05XakRNbVhUMg?oc=5",
+    "published": "Wed, 02 Dec 2026 00:11:39 GMT",
+    "matched_query": "police custody death settlement million",
+    "status": "needs_review",
+    "detected_at": "2026-12-03T14:35:57.352225Z"
   }
 ]
