@@ -7668,5 +7668,25 @@
     "matched_query": "police custody death settlement million",
     "status": "needs_review",
     "detected_at": "2026-12-03T14:35:57.352225Z"
+  },
+  {
+    "id": "51e019c953",
+    "headline": "Two women reach $1 million settlements with West Virginia State Police over hidden cameras - WCHS Network",
+    "detected_amount": 1000000,
+    "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZlBLMTV1TVFscDFydXpsNTZNQWtoeWJEazZYeU5kUGM3UDZLZmMtNjItbnVZU3FJemFOblNCT3hvNllsQ2lxbGoyTE9jXzVsNnhyaUcxdHFHMGFnSTdLbks4WC1tVGJFdkV4WV9fc280ZUN0OWhLQ29GNm1wLVB2MDVBcENIMnNQV1JhZTlOWU9yMTFHRExma0xfRVBkVWotUDY5OHhkaTNvRlgyemVHaE54d3JVQUY5aHAyenQ4OEFHazA?oc=5",
+    "published": "Thu, 03 Dec 2026 23:50:46 GMT",
+    "matched_query": "police settlement million lawsuit",
+    "status": "needs_review",
+    "detected_at": "2026-12-04T13:07:22.512864Z"
+  },
+  {
+    "id": "1f415fc592",
+    "headline": "Lawsuit for over $50 million filed after autistic man left paralyzed from police shooting - WBFF",
+    "detected_amount": 50000000,
+    "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZFlFRk9hd190ZGllYXlpcURMclFNQ1JHNDAyZlQ0NUtkUzdnTnFka0drZFRsVlhGc2hFWmVaaXBtdlpLTTUtXzZMYTRIOVpINnFpZUxONHgwdmNBZW5jZGpYdFhrbzl0X3c1OEVnSVpSMWs3bVRMa0R1SlJUdlBBVTlrd0hDWFJqYXNoUHoxX216SW8xS2R1bkJoQnBBcnFGZE1Wa0JtTllsVHM?oc=5",
+    "published": "Tue, 01 Dec 2026 21:35:42 GMT",
+    "matched_query": "police shooting settlement family million",
+    "status": "needs_review",
+    "detected_at": "2026-12-04T13:07:27.586575Z"
   }
 ]
