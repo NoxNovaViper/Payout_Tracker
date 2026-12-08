@@ -7688,5 +7688,35 @@
     "matched_query": "police shooting settlement family million",
     "status": "needs_review",
     "detected_at": "2026-12-04T13:07:27.586575Z"
+  },
+  {
+    "id": "b26e0ef009",
+    "headline": "Aldermen zero in on financing and advance $20.7 million in police settlements - Chicago Tribune",
+    "detected_amount": 20700000,
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvc19oWWx3Z3Y5UHVfQVBjQTNWYTdPZklIVXFvdFREX2p3dUNoQWd5WG1YV3BYeUlyOVJUeDJ0T1lBNk82TERpd2lSQU92cWFYanRoVFFiNWZSLU5CMVVfd0hFOEdMNlZENkF3SVp6bElGYjk1OWxPN19pdGFMdWs?oc=5",
+    "published": "Mon, 07 Dec 2026 20:56:45 GMT",
+    "matched_query": "police settlement million lawsuit",
+    "status": "needs_review",
+    "detected_at": "2026-12-08T01:24:50.355283Z"
+  },
+  {
+    "id": "c62aedb2fe",
+    "headline": "Wilmington Settles Police Overtime Lawsuit for $1.4 Million - Delawareonline.com",
+    "detected_amount": 1400000,
+    "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeHhwWkoyTnJZUVNXOHJ5TlVYQXUyY01ibU1uZE5SSE1MeTBTR2hlSXRjQ09tRlRvdVlETnhPV0tZUm5UZV9ob0pFbnQ5MG01N3pBQm04OXU0aldTV2FLcnZwZ3pDaHYyRk41RVd1ZjBIYkhlTUFvQ1RRNlpHcS0wM1lia2dpc2dlNmVvenh3TWNvdzNHOGJxdFMta19zbEFKYzJaZlpOeXdSbkp0aGFxa0FCbkZfUlhzY0FEZDI1bUYyQQ?oc=5",
+    "published": "Mon, 07 Dec 2026 19:42:21 GMT",
+    "matched_query": "police settlement million lawsuit",
+    "status": "needs_review",
+    "detected_at": "2026-12-08T01:24:50.355303Z"
+  },
+  {
+    "id": "1ae693a891",
+    "headline": "Victim of alleged assault by Dearborn police wins $10 million settlement in lawsuit - FOX 2 Detroit",
+    "detected_amount": 10000000,
+    "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4teThST0Q4WU1HNUxzQVBlc181RTVfVS1QMU42NXd6ME14a1pyUFdvWnZVWlRZeERDeFRrNld3SjdTNlpzODRWUU9JM2wwYWhCemRV0gFYQVVfeXFMUDQ0djFQaFhObWVhb3ZPMHluZTFidThUNi1wdEhQSDdYR0FCdnUxTnlwMFJzUS0zTHV4MDlRZmtjTXJVUHM4X3Bvdld5VGlLeDBkVWY2MVNoSQ?oc=5",
+    "published": "Wed, 14 Jun 2023 07:00:00 GMT",
+    "matched_query": "wrongful arrest settlement police million",
+    "status": "needs_review",
+    "detected_at": "2026-12-08T01:24:58.233355Z"
   }
 ]
