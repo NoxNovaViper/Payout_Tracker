@@ -7718,5 +7718,45 @@
     "matched_query": "wrongful arrest settlement police million",
     "status": "needs_review",
     "detected_at": "2026-12-08T01:24:58.233355Z"
+  },
+  {
+    "id": "e67c39e2e3",
+    "headline": "Chicago could top $300 million in police misconduct settlements this year - NBC 5 Chicago",
+    "detected_amount": 300000000,
+    "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTlZrdHVoeGJLS01PQUhzVkhSRGVEMURzZ0I3czBCTFVRUWlrLUt3UVRuNXMwS2h4ODZFODBZREZBdVdEdE9BakhsbmRlYmlEZWRIaVoyMEdwYVBoUVdKdDF3WE9yX19rZFJ0Tk5yRUxoREVJYUNpVmh2U0VRUG9DTU5BMnRNcDNoNEJnaWNOQUFQYkxRRXA3YjUzdlVwN19zQkhKRTVGU2R1VXc2RndWS1NvSlNPdTdwWGg0R9IBxAFBVV95cUxOekdLYmVhVkZ0cVA5dWhOaFpNSEJSZWJRS2xwRnpNa244bC0yd3JoX2xVZlBPV0F1MlhJdGJSNTJoX0syUmhXMEtXOFEzR0pqb0IxMmIxdzNqLWpqZXQ1YmxESC1EMzVpQmZGVTNJQ2JiX0tUYTBjdFVHYS0zWklTNVZQVXJyemkwdy10YWVFS1doRzU4WHhmS1E0eGlnVERjLVZtTkI0TkxESlB6VEduSzVvNjFlMG1xSzF4SWctN2pVTUdD?oc=5",
+    "published": "Tue, 08 Dec 2026 00:52:57 GMT",
+    "matched_query": "city council approves police misconduct settlement",
+    "status": "needs_review",
+    "detected_at": "2026-12-08T23:11:32.541700Z"
+  },
+  {
+    "id": "25c05ff20b",
+    "headline": "Finance Committee backs short-term borrowing to initiate $20.7M in police misconduct settlements - Chicago Sun-Times",
+    "detected_amount": 20700000,
+    "source_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdTM0YU11d0RJMU0yNzhRektKNk9TWmdJcmZid2FOMFhCSGhvVzdrbDk0Yk5ocDc4eENCLUt0ME5vSEd3YjZ2SlgxVTlldGZDZ25PbjZWWHdZanFUSjFBeHBrVmxnYUg2MkQ4VGlTd2E4bFZhdFhXYUNhMTFFc25IRnl2aUNMcGVxQm9NSm93TEVWblJtTkJmVkx5bnh1alAxRUVzSVlSVWYtWWU2YXY3Ym8zajlrTVpGWnN3MkNpSmMwRHREOC1MSG5Hc2FueVdIWTdzUVljX09uMU1nMGE1V0JEYWlGQmQ1amc?oc=5",
+    "published": "Mon, 07 Dec 2026 21:03:00 GMT",
+    "matched_query": "city council approves police misconduct settlement",
+    "status": "needs_review",
+    "detected_at": "2026-12-08T23:11:32.541716Z"
+  },
+  {
+    "id": "2fedbc96a1",
+    "headline": "Lawsuit for over $50 million filed after autistic man left paralyzed from police shooting - WBFF",
+    "detected_amount": 50000000,
+    "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOS2k3ZDEtclFkYXpNYzE3N1dTSFIyTWlCbTZNNnlzNUdOaXVZNXVSWXFjbWJBOXMxVzhMVFR3QlNGOTlLbURudGRCZ1puLXlXVkU2ekl2TW92TV83dVc0Zi13QnhsQzJDeTFGSG1LcEJJdGFlVHhlN2plUmxMZ0h6bzdOY3BlUkN2Ri05Tkh1cWhOcy1yWFZlNzFRM3R1Q2FH?oc=5",
+    "published": "Tue, 01 Dec 2026 17:45:04 GMT",
+    "matched_query": "police shooting settlement family million",
+    "status": "needs_review",
+    "detected_at": "2026-12-08T23:11:35.764342Z"
+  },
+  {
+    "id": "09cfa1eaec",
+    "headline": "Seattle police chief finalist settled $1M bias suit against city - FOX 13 Seattle",
+    "detected_amount": 1000000,
+    "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBNR0dLTUlpWHZ1X0NDSTdwMnVITUxpNUJKamJwalpYeWRQNGZVUzhtU2lrUU9jM0w3RFlnQ0NCLTFBYzZjUTNScXJuR0hkcV9BQVVyTEtoMTJneXdNc3RUWXhzb2Vjakg1Wlo2UTQtTVFrYjNRTU9N0gF8QVVfeXFMTVYxLVhPUFFDUTFXRWxUdkZXTkNTUExkanN5Z2VWN19ZUy10ZEl1Q0g1cjdoRFM4S1JGcDV6aW91ekZpMnRwV19aalBzUHpleTFnY3U1ZlVkV1VQS0tJT2pzNzk4WmpjM0tJSDNKNnlXLUpJd1RsTWw0VDFrNQ?oc=5",
+    "published": "Tue, 08 Dec 2026 05:14:15 GMT",
+    "matched_query": "police department pays settlement civil rights",
+    "status": "needs_review",
+    "detected_at": "2026-12-08T23:11:37.511563Z"
   }
 ]
