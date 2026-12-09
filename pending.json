@@ -7758,5 +7758,25 @@
     "matched_query": "police department pays settlement civil rights",
     "status": "needs_review",
     "detected_at": "2026-12-08T23:11:37.511563Z"
+  },
+  {
+    "id": "6cb9ef11c2",
+    "headline": "Chicago City Council approves borrowing nearly $21 million to settle four police misconduct lawsuits - CBS News",
+    "detected_amount": 21000000,
+    "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMVM1eFJsTUgtTGNuLTlPV2ZZbzdqenR5UG92ZkN2bUdGWXBWWTNXTkZfTFRPWGVxek9TLUNTMTJKWm0tcTJfSG1SaWsxUFhnQXktYTJRd0hmRW9EX3ctcUQ3M0RZNllzUnZGLWlLWTB4TDdMSkFxQ2pCdHNqTTVBQzlKNzQxUThWRVZCb3hTZHFxeDYweW1Mc1ZhcGcyWENzQzgwbkdhWmFobzFQQmlHcVd3U1JaUVU?oc=5",
+    "published": "Tue, 08 Dec 2026 23:48:00 GMT",
+    "matched_query": "police settlement million lawsuit",
+    "status": "needs_review",
+    "detected_at": "2026-12-09T09:59:34.186515Z"
+  },
+  {
+    "id": "169c473de0",
+    "headline": "Chicago to Borrow to Pay $21M to Settle 4 Police Misconduct Cases - WTTW News",
+    "detected_amount": 21000000,
+    "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeTZGSXZjcGtuNG1KX0RUbi1idVNFTkY0M0RPd3RZN0NoZ0ZWY0oyTnBTLUhwWmlET2VsSXV3dHdudzhxYXZwMzdHRlltVG5aZmJzZzZiYmZVTElpbmwxS25iNDJtX0RiVmM2cjRMUm01ZHpteUVzWmk4SjZXRDlQa093Z1JKUGljTUhwQ1lVVnB0Zw?oc=5",
+    "published": "Tue, 08 Dec 2026 19:17:24 GMT",
+    "matched_query": "city council approves police misconduct settlement",
+    "status": "needs_review",
+    "detected_at": "2026-12-09T09:59:35.729258Z"
   }
 ]
