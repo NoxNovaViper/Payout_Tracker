@@ -7788,5 +7788,15 @@
     "matched_query": "police department pays settlement civil rights",
     "status": "needs_review",
     "detected_at": "2026-12-11T05:24:24.230399Z"
+  },
+  {
+    "id": "d47c6f302b",
+    "headline": "Chicago to pay $3M to settle police hiring discrimination lawsuit - Police1",
+    "detected_amount": 3000000,
+    "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZjl0SEpzR1RXR0gydnNwbTJRS0dGUnpvelg0LVlUemowMlFPbmwzaElveGZVeVF3SHJrbUhDWXJzX2N4MFpkQWp3TWFoWm9HaE93R1NiTkJmeGxxYWZPQzZVNWpUWGNER1MxTnBEa2IybHBBQ3E1ZURSRnhoemo3T25XQ1AteldKNVl3WU9KY3RNUXA2VlVWeGtWMC15Yi1vbGhyTmVXci1mdWFObTNNUFdFdWQ4MkI4Z3ZocTRQNEgwZUNRbmhqSFBiWENibXZ3X0FnSFdn?oc=5",
+    "published": "Mon, 08 Feb 2016 08:00:00 GMT",
+    "matched_query": "police department pays settlement civil rights",
+    "status": "needs_review",
+    "detected_at": "2026-12-12T05:15:57.262725Z"
   }
 ]
