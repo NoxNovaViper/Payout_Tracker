@@ -7798,5 +7798,65 @@
     "matched_query": "police department pays settlement civil rights",
     "status": "needs_review",
     "detected_at": "2026-12-12T05:15:57.262725Z"
+  },
+  {
+    "id": "2421bcf9f7",
+    "headline": "Spokane Plans $5 Million Settlement in Fatal Police Shooting - Demokratis.co.id",
+    "detected_amount": 5000000,
+    "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB0Znk5N0hJMEJNa1dMRXJiRVZLQzBIWGVrb2Fpc0dYcHZ4RlZnYjVFb1RKenZIZFNLSlcydTBGSDRnczk0UWVpMXBOZF84TmdReENyd0VBQ2txWUNhRjFvNnFGd2RVbjdLWHJVWUtZeVkyQUU?oc=5",
+    "published": "Sat, 12 Dec 2026 09:30:14 GMT",
+    "matched_query": "police settlement million lawsuit",
+    "status": "needs_review",
+    "detected_at": "2026-12-13T03:58:49.239443Z"
+  },
+  {
+    "id": "9f82124ee4",
+    "headline": "City of Spokane poised to pay $5 million wrongful death settlement in police shooting case, largest in city history - The Spokesman-Review",
+    "detected_amount": 5000000,
+    "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORUtRRUdYRzZEME5QNE5tUlhobXFIOHZKVXJ4blF2ZjY3R2hLYjFvTGlZRlVmYlQ3bGpaaEFobVNBVFlJT0VPYWdEcW43dFBLUnJyODhMWXVFeVJTRmtkamZOa3o0YnNiQXFqYTl2TG03ekdEbW4yREtrbVh5bFg4aGRhelpUWWFDVl9SeE9TdktaY0t1bkVrNjBJWGp3QQ?oc=5",
+    "published": "Sat, 12 Dec 2026 02:45:00 GMT",
+    "matched_query": "police shooting settlement family million",
+    "status": "needs_review",
+    "detected_at": "2026-12-13T03:58:54.125437Z"
+  },
+  {
+    "id": "2a0e4166bc",
+    "headline": "Allen Co. Sheriff\u2019s Department to settle two lawsuits totaling over $1 million - WANE 15",
+    "detected_amount": 1000000,
+    "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPU3d3TGtIZGRLVndpWFdvcFZvT183Mk9wY1VzZ2tqWmNlWEpBLXdGelRLR05sd3h6MVh4UGphM3c0YWxybVlzVWpBVURCM3Bnc09YNXB1VUNDWXZzbkdxVF9KVDRHai1odnE4OUJzWGJGTzZvSUVheEhkQTJ0d2R3RWhLYXJCd2JBVjc0dDVTVVVsZEZqcjFGZ0tvQnpkVWZUMnVVVkhJakowR2JmSUHSAbMBQVVfeXFMT0VJeWMtTDZRZWZaM3R2WFRBRmlBcmxSakU0bWFwX1FrTHpsaUNRVXdaWTJQUmlUaVFVWlhKaVc5U3p0am5LX2pleHpYeVBnRHA2N0o2UGI2UnBBQmhZS0p4V1JNRUFjaWx1aVRNX2VUUFAyWXMycS1PLWs4ZU0xSE50NDc3Skh3anU1emVyZ1pUdHNhOG1IemtnUDEwb084bUF0QlRKLUFPVkxscTN4blN1NW8?oc=5",
+    "published": "Fri, 11 Dec 2026 21:48:56 GMT",
+    "matched_query": "police shooting settlement family million",
+    "status": "needs_review",
+    "detected_at": "2026-12-13T03:58:54.125472Z"
+  },
+  {
+    "id": "18194d9dbb",
+    "headline": "Family of teen killed by officer plan to file $100M wrongful death lawsuit - WSB-TV",
+    "detected_amount": 100000000,
+    "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNaXd5LUdaQS0tNGFDb3B2d19pSkVkb2JrNjdEYU5yWW41UkZfY0JYMkF6anJ5T2xLMExuaHRRdHQxdGRfaUFOQ21tdktHYjd3YzM2SHMzcHVBem1WeVdWZlhCaXEyS1NmTk9DaVNEQnBYb2VzN1JSdXZwZFFocTQwWlVNT29uYy1zMUFpbGg2RUg1VGpyMlZDREtYdW42NWFNeEphUE9OWjcyQl82cEFMd0ZmRHdyTWkwTzNBcWFZTzFJRDBCaGpoUkowSjRLZEl1ZkFJZTlHeknSAewBQVVfeXFMUGd3MG03V202eFp0Rk82OXQ4RXphYThaTkJiTlgtQkl4SXF3ZExValNhQm1EZEhIaG9DZVdqUEVldmE1VWJUN3ZTd18wTXZaZzM5eU9ScVVleEJZZEo4SjFxWWtWUERuM21hU0JSdEw1TEF6TVRIX0NYSGc3NXVyc0tDNmUzaUIyRVhUX0V4ZGc2eFJlSFNJWmYzR3dOZTZMc3E1SjhBQVpqM1NsMGIwX1Y3RnI4d251cDhWVU5uNnMyZ2lRYTJqUl9KSWNONUh5QUYzQW9MbjJoT0NmYVhEbEF6OGFESEdCMDlMUmU?oc=5",
+    "published": "Thu, 10 Dec 2026 18:26:31 GMT",
+    "matched_query": "police shooting settlement family million",
+    "status": "needs_review",
+    "detected_at": "2026-12-13T03:58:54.125486Z"
+  },
+  {
+    "id": "fa8b4f8e23",
+    "headline": "Spokane to pay out $5 million for wrongful death settlement in 2024 police shooting - NonStop Local KHQ",
+    "detected_amount": 5000000,
+    "source_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZUxIczVkRlVEV2hpcXh1ZnZya1g3VGY5QXkyZ0t0WWlkVUZhSUxzZVlRRWFlOUdtSEttZmk2Zm5MZ0VFLWs5Qk1OeV9PRFdlNGw2bEVrcV9pVTVoNVp6LUhaR0haMHBpeHJrQVdiYkpXSTZiNjIwMHFrU19qUnQyZzB4dC1pdmo0NmtwcW1hcF9pRDVnTmVMeUNKOUF2V3AwdGg0T29TWE9GS2tjSElUbUM5ZDl4ZXZqZnpyeEFyWFJVYkJTT2kzd1VBWnVORTJNZUpYZTBTVlJCLTJHUEZVU1Fad3U2M1c1SEZsTmtB?oc=5",
+    "published": "Sat, 12 Dec 2026 05:28:44 GMT",
+    "matched_query": "police shooting settlement family million",
+    "status": "needs_review",
+    "detected_at": "2026-12-13T03:58:54.125492Z"
+  },
+  {
+    "id": "6f95157de4",
+    "headline": "NH police pay out $4.3 million to settle civil rights complaints - Foster's Daily Democrat",
+    "detected_amount": 4300000,
+    "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOY1JldDdjb1NXa0x1UllrWWZjejRYY29mOFlTYnFKSmwyeGJXYmR0Z3lxX3NWOWhMamZZOU1CbGZzRGdHaFloSGFpaDBwVVFQeFpLb3gxZjVoeTdPWEFvY0lHUFR5TDBkMkUxdUUtM0Q2TEY0c3ZhTlpIbFoxX1FNXzBKX0RDWFNNSnZ2dXBSVG1oUzdzVjhsOTVJN2RJeTkwX1plZTV3VXpDdXFxSGFxQ19mT1ZZQ3RxX1E?oc=5",
+    "published": "Tue, 28 Jul 2020 07:00:00 GMT",
+    "matched_query": "police department pays settlement civil rights",
+    "status": "needs_review",
+    "detected_at": "2026-12-13T03:58:55.911276Z"
   }
 ]
