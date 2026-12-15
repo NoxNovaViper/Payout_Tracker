@@ -7858,5 +7858,25 @@
     "matched_query": "police department pays settlement civil rights",
     "status": "needs_review",
     "detected_at": "2026-12-13T03:58:55.911276Z"
+  },
+  {
+    "id": "c16337594d",
+    "headline": "City of Spokane poised to settle police shooting case for $5 million - KXLY.com",
+    "detected_amount": 5000000,
+    "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNVpfdzJ5elZDVnlxWXFka282LVVQQXg1OWxXUWVaWUNxU1d4eVp5dnRJNV9SdTRjd0dmR1RhZ0k3bTJRdkwtVnd4bWQ3cEE3X21fX1dNbUlEQW00aW5QRlBsUXFvSVh0YlA4ZTNzQjJaQ0pBNVlQVFdDMHdZcTV0VVdrOHVyN1NkdmhnQk9qSzhKeTNmeFFnTzl4dWx6NEdJMjU1dXBrRkh5QzNQcWJxYmZUTlI0bkNVV1Q3TTJSazNjTWtocUt5SEI0VDdtNnNnQ1pJRHhINmVkXzA?oc=5",
+    "published": "Mon, 14 Dec 2026 21:56:14 GMT",
+    "matched_query": "police shooting settlement family million",
+    "status": "needs_review",
+    "detected_at": "2026-12-15T09:35:26.942599Z"
+  },
+  {
+    "id": "6a6b6327da",
+    "headline": "Spokane Approves $5 Million Settlement in Police Shooting Case - Peradaban.id",
+    "detected_amount": 5000000,
+    "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Uc3hNUnpWSGMxSkhyUk9mVERwdmdZY01xbGNQNkZvNzBVVkFmWWNDLUNydDB2bldGeXMxYk5DMTdidWdlRnlrOHp3bW9EamtmMGZ5N2ZXTUw5Y19aZ3M1RmlyeUNrMFlzS2c?oc=5",
+    "published": "Sat, 12 Dec 2026 09:14:51 GMT",
+    "matched_query": "police shooting settlement family million",
+    "status": "needs_review",
+    "detected_at": "2026-12-15T09:35:26.942635Z"
   }
 ]
