@@ -7878,5 +7878,15 @@
     "matched_query": "police shooting settlement family million",
     "status": "needs_review",
     "detected_at": "2026-12-15T09:35:26.942635Z"
+  },
+  {
+    "id": "ee1be4f088",
+    "headline": "Minneapolis City Council Approves $5M In Overtime For Police Department - CBS News",
+    "detected_amount": 5000000,
+    "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd01TN2MtdnV0RXVPYXN4MkRwblhFbkhoc1h2OU5Ma2pvNTZSUllxSmswRjhuMkZqOUtVTXk5RW14X1ZtR3ZEbE5JVVVudWxxOW5vc1BjaXhKMnNnc05MNHNONTV6VnpfWlJSZEJyaHFIeEd4WUg1YnR5UFBfWm1rcXB5cWd0SngyTGtLUldyenowRzJkRmFCc3p0bmY4TE9ZY0hCbUR6SW9aZndNMUNr?oc=5",
+    "published": "Fri, 18 Jun 2021 07:00:00 GMT",
+    "matched_query": "city council approves police misconduct settlement",
+    "status": "needs_review",
+    "detected_at": "2026-12-16T05:37:43.580187Z"
   }
 ]
