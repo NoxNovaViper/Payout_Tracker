@@ -7888,5 +7888,15 @@
     "matched_query": "city council approves police misconduct settlement",
     "status": "needs_review",
     "detected_at": "2026-12-16T05:37:43.580187Z"
+  },
+  {
+    "id": "b133507a01",
+    "headline": "Chicago to pay record $260M for police misconduct settlement - KVUE",
+    "detected_amount": 260000000,
+    "source_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOZi1TemhKMVBSU0ppc1IxZFpjVXpDZEZhb2kyaXpreC00TTRzdzZRSzN3ekljclJCWm9HeDZScXl4cFdBSW9acHB6a2ItRHRYSmxLRWlUZ1h1TEppUWhXNVRPckU4VDRTeW9aZTYyZVUzSVNYT0VnTW16clUwYWFLd29fWXFNZlFubVg0VXAzakIzaHc1QXBVeW5oWXNlN0hvRW5ZMURPU2JZY2NSUzYxNEJIeGtiRnB0eG1zZU1zSlViRm54aVdmY2Q5aVdkbTNReWJNRUNjUUxFUldYd1NyeUpvd0RNSTVEcHc?oc=5",
+    "published": "Thu, 15 Oct 2026 07:00:00 GMT",
+    "matched_query": "city council approves police misconduct settlement",
+    "status": "needs_review",
+    "detected_at": "2026-12-16T20:50:17.653098Z"
   }
 ]
