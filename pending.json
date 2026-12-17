@@ -7908,5 +7908,25 @@
     "matched_query": "police settlement million lawsuit",
     "status": "needs_review",
     "detected_at": "2026-12-17T04:52:53.761209Z"
+  },
+  {
+    "id": "51640428dd",
+    "headline": "NYC paid $200 million to settle police misconduct lawsuits in 2024, report says - Gothamist",
+    "detected_amount": 200000000,
+    "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTUlOdUoydWJtQXJBczF2QVNGMzJzYlRiR20zckFXcTFyQkF5TUdqdnRyb2l5dTBiQWd0TVRLRzVNMHlkcEFoaU1vQWtZZWtoWTJKa2hrVVRiWHZSMnFkNWl5R1VrS1JOVDh4N0JfemtBZnNtVWlsYnNJOFhhWGlSYVF4dWVpcHE5VnAweHRkV2tkUDRpdzJ0WEctaWN0S2o3bjFtQVhWTTJwMHJsY2c?oc=5",
+    "published": "Tue, 18 Feb 2025 08:00:00 GMT",
+    "matched_query": "wrongful conviction settlement police million",
+    "status": "needs_review",
+    "detected_at": "2026-12-17T17:42:56.858186Z"
+  },
+  {
+    "id": "b019485921",
+    "headline": "Spokane agrees to $5 million settlement for 2024 police killing, largest in city history - The Spokesman-Review",
+    "detected_amount": 5000000,
+    "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVzlmc2lSc0k1b1JYNC1rTUdoQnFjWFFCQTI4Q0xmbTVYeXlKaVppRlNOaXc5UHktbnBBWXVNa2Z5eFNmSlFrYlFTU1VwWjdmUjdGVHB0Z2w0V3FLSFpWLTRMVHhhWXlmWTNyenlfQzVNQVBHTFVjbmpvSjZ1VEdzdEN3eEdXbVpQSWFHRURGMDNpeldPTlBlXzVlRUF0UQ?oc=5",
+    "published": "Thu, 17 Dec 2026 05:49:00 GMT",
+    "matched_query": "police shooting settlement family million",
+    "status": "needs_review",
+    "detected_at": "2026-12-17T17:42:58.482186Z"
   }
 ]
