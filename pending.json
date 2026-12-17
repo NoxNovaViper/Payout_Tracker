@@ -7898,5 +7898,15 @@
     "matched_query": "city council approves police misconduct settlement",
     "status": "needs_review",
     "detected_at": "2026-12-16T20:50:17.653098Z"
+  },
+  {
+    "id": "f2d9f2d4c7",
+    "headline": "Mayor Johnson Again Proposes Corporate Tax Hikes to Bridge Budget Gap; Says City Must Borrow $481M to Resolve Police Misconduct Lawsuits - WTTW News",
+    "detected_amount": 481000000,
+    "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeHVlUjFHd1dqUUdFUlozYzdLeV9KaWNHWDlKXzR0MVk0MHhTSk5vY21mb2VRdEZqZnNrZE9JTERwa1lDbXlUTVJ0SjJScGtubi1rTDZPNGxNOVlvUHFkS0JfLTE1NzE3QzVWdEpKOVg1MTVDVEZOSXJyeEEyRF95UklNZkhXWERydDNMYmp2dl9waUZndVAxTjlwc094ZmVrS0xSTjBfTks5VWdCb2xVLUJPM1c2blVLRDVtUlpB?oc=5",
+    "published": "Tue, 20 Oct 2026 07:00:00 GMT",
+    "matched_query": "police settlement million lawsuit",
+    "status": "needs_review",
+    "detected_at": "2026-12-17T04:52:53.761209Z"
   }
 ]
