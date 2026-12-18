@@ -7928,5 +7928,15 @@
     "matched_query": "police shooting settlement family million",
     "status": "needs_review",
     "detected_at": "2026-12-17T17:42:58.482186Z"
+  },
+  {
+    "id": "9ad5b76994",
+    "headline": "City approves $5 million police killing settlement.mp4 - KXLY.com",
+    "detected_amount": 5000000,
+    "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRklPY1BUN0lBSVlPYXlTVTNXSUxZRF9NSDFyY1h3X3dZSXVNcWI5YTE4Q3ZQZWpLUzhIQ3FxWTBWT1lTTnZDdjlJWnphN1ZYcVppcERSRklKclVnT2NLaWpPY1N0MkoyMXlCa251QVJWdGdXSWtwUVpEN3FmU0h4SVMwbEFCcjY1RGlhZkJ3Mlp2djNYUHFnMEIxTGg4RFBfM3dtb1pzcHg3X1ZpRmwtZFpIbWRLRXRlZWNXSUZ5VkpqWDdvTkY4?oc=5",
+    "published": "Thu, 17 Dec 2026 22:47:00 GMT",
+    "matched_query": "police shooting settlement family million",
+    "status": "needs_review",
+    "detected_at": "2026-12-18T04:13:26.771345Z"
   }
 ]
