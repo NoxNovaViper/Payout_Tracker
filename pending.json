@@ -7938,5 +7938,25 @@
     "matched_query": "police shooting settlement family million",
     "status": "needs_review",
     "detected_at": "2026-12-18T04:13:26.771345Z"
+  },
+  {
+    "id": "b41a09cb73",
+    "headline": "Boston police account for $31 million of city legal payouts since 2020, including $16 million for wrongfully convicted man - The Boston Globe",
+    "detected_amount": 31000000,
+    "source_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOREJHeGk1djBkVmxnNDRfUGdBMmZvTGRFVTFtWGFKNThNQWl6UVBOMFlqM2RFZnBmRkZRbnZabHJXR2pZVkl0bDZtWm1YNjh0LTd0TDFpWlZkTHNiejRZRDJBQ2dMMTNzSFR4a3RianFrdHp2U19FclZMektJU2ZmNkJ4Vk5KYi1LSVFsWWJpejRWdjhOemlNdkZmN25XNW8yYkpPSG15SnhOMDlKVHItRHZCU2ozUHdxLTlKNk94M2diLThUZjAxbnJ4eFJtSWY5MU9qSkFWWWFaQmd6UUVDRjkwU2RoSzVIZ0E?oc=5",
+    "published": "Tue, 24 Jan 2023 08:00:00 GMT",
+    "matched_query": "wrongful arrest settlement police million",
+    "status": "needs_review",
+    "detected_at": "2026-12-18T17:27:09.367181Z"
+  },
+  {
+    "id": "a6f8aef930",
+    "headline": "$40 million in Louisville police misconduct settlements: Here are some of the cases - The Courier-Journal",
+    "detected_amount": 40000000,
+    "source_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZlFHNzNYQlFMQ3hnZzZlSEphQ2tmTDBTUEFpYTJXdk41UENrNGh3RnZQSVBLaERLUEQ1T2FRYnkzOVRZOXNtWVhsdlowOE5pNlNjM2VHVUFDYmR3YUUwNmF1ZmJaQ0F3dWI0QUFmVmRsYWZSTk5HXzJrMnNKSDJYT2t6OEQ5NFBEcXhwQlVoajJBLXR4SDVveDFRNVRRTEY1dmM5QWZzZlJJZnpZeVNINmxQOGpiU3cyU0RvMjhvTVhEREljajg4TkVCQUlBS2VyU2xraGNiWE1ibnVWQktKNnRHZUpZR0k?oc=5",
+    "published": "Fri, 10 Mar 2023 08:00:00 GMT",
+    "matched_query": "wrongful arrest settlement police million",
+    "status": "needs_review",
+    "detected_at": "2026-12-18T17:27:09.367253Z"
   }
 ]
