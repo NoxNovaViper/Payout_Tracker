@@ -7958,5 +7958,25 @@
     "matched_query": "wrongful arrest settlement police million",
     "status": "needs_review",
     "detected_at": "2026-12-18T17:27:09.367253Z"
+  },
+  {
+    "id": "1b424cd4b5",
+    "headline": "$260 million: Chicago is paying out the largest settlement ever for police misconduct after one detective led 17 wrongful convictions - Audacy",
+    "detected_amount": 260000000,
+    "source_url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQbFJwTVZSZ0YzNG1YSXpYZFMzaEpaSmhsZXhXOVJhb3pOSnZ4WjQwVHRZNnA3TmI4dnhGMkIyUmlBTEFUZ2tDSzNfVnAwUE91TldjS21fM1VrRlNzWDEtWEVXVlN3SXhqM3d3R0ZsZEhTWktTUl9ZdkgyMVJVN1BQa1hpNnczdE1hMmFGVTdUS0NGWl9nWWxXM2JzenJWTzhNWUNtZnZDNWVxSV9jRFZXM21LdWhZdEdyeE9zYU1iT2kyV2pXQWY0TjRkQnNjeUNiNlNlMkRwa0FhUGM1dW5GQ0xTeXl5R3ZFYTNCUWFaZmhZbkQ2Y2hWOUhBWU5zZk9tck9F?oc=5",
+    "published": "Fri, 18 Dec 2026 19:46:34 GMT",
+    "matched_query": "wrongful conviction settlement police million",
+    "status": "needs_review",
+    "detected_at": "2026-12-19T04:07:45.617982Z"
+  },
+  {
+    "id": "b49e2689de",
+    "headline": "Family of man fatally shot by Canton police officer in 2022 reaches $3.5M settlement with city - WKYC",
+    "detected_amount": 3500000,
+    "source_url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxORDBhRjZWNXFxdjNBaUx4Q2JhQ3pjYXkxV1RqaFZzMU1JbkM0SzZLNzFqOEtYS1FSY0k3ckcxeDFpUmQ0YlFCUFRFdTEzYzIyZU4wYXg4RXRxQU95SEh4cE1qZDROMWZDRHdmX2p5QnFQZWk0eVRReWtqOEFXYkc0M1Fac3RCZ1lMV2hGZ21GbFhLSzdrQVo5NjY5RDhrM2JmT3RZb0lOVEtrdl9VeWMxZTJySHo0OWtwaFNvTm1RaWRkcHcya2NJUDFjanoySlFJY3U2Rko0WmRlYzhSRVZnS3RuQUpCZ3Y0WHdHZGF1UThWLXJSRVNaOW5tblFQczRjUGtnZ1hhblo?oc=5",
+    "published": "Tue, 20 Oct 2026 07:00:00 GMT",
+    "matched_query": "police shooting settlement family million",
+    "status": "needs_review",
+    "detected_at": "2026-12-19T04:07:47.200911Z"
   }
 ]
