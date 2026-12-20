@@ -7978,5 +7978,35 @@
     "matched_query": "police shooting settlement family million",
     "status": "needs_review",
     "detected_at": "2026-12-19T04:07:47.200911Z"
+  },
+  {
+    "id": "ad9002fc38",
+    "headline": "Two women reach $1 million settlements with West Virginia State Police over hidden cameras - WV MetroNews",
+    "detected_amount": 1000000,
+    "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdGdIQThJVDZScGhBTV9xbGRkQVhjUzcxaUI5LVdRUkhUYk9Ra0tpU0Fya09Vd0s3bk5uQndONWdkVENTUDNsYS1xbVpSb0M5a19BdXhwenRsLXcxRnh0ZUgzY0RMNHl3NU5rcDZIaWJfSmIzN3NaVXpvSExveHVXYm1yQU9kZXYxVWR4UzZNcTNEaUFoSEpqSEhuZFhVUjQwRmVvZHlkZVJreWNMcHVpWkZLcE54T3pCTW1IdGN2R25RMms?oc=5",
+    "published": "Thu, 03 Dec 2026 23:48:46 GMT",
+    "matched_query": "police settlement million lawsuit",
+    "status": "needs_review",
+    "detected_at": "2026-12-20T03:53:33.111678Z"
+  },
+  {
+    "id": "d9df0e90c4",
+    "headline": "$260 million: Chicago is paying out the largest settlement ever for police misconduct after one detective led 17 wrongful convictions - Audacy",
+    "detected_amount": 260000000,
+    "source_url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQWXU1ZGh4VnZwcDlXQmZadkpvUkExUWFER3JrZllpT0JOcG1mcFlBb0JfNGlyWVJacm5rdjkwNjg0Q0x0TmYyVEpkdExaWjhJMktOTmlFdW9rRDZPN2RjaEM2NkdrUTFLOWtQSk1KWHdRemlQZlh4aUVaSFpSTVdobnFRdFNvWmVoUEtUSHVKYndHZDFfbXkxNWlaRzlCcTk3RHhCd0JZYjVFUFNiV1dsQUFvSTBOcHRleXdvU2M3S1RhODIzZWYwVUttNWtRblkzM09NR1VFZjZpQmxKRXlyOXI1akpQaTR3VnhxZC1CNDVrc2hhYkllMWdiUjUwTHY3ZUlRMHAwdUl2U1o3Q2s0?oc=5",
+    "published": "Fri, 18 Dec 2026 20:00:12 GMT",
+    "matched_query": "wrongful conviction settlement police million",
+    "status": "needs_review",
+    "detected_at": "2026-12-20T03:53:36.339488Z"
+  },
+  {
+    "id": "2e2b3c3c66",
+    "headline": "Columbus has spent $1.7 million on use of force settlements involving police since 2010 - 10TV",
+    "detected_amount": 1700000,
+    "source_url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNNnZOWkhmYW42N0xkMnVWQzFXa3QxaE1UVWozV1YyMlF2ZmVJcmxZNUxhRXA4V2dqWXNvVUstZzFSV3UtSXFiUEJ1VzluRE5Wak8tVzdmQTJXSlNFNFBIV3A3MWlKSlhsMW9YNHB4ZUNfMWNDMWZ1TDQ2NzVuMG8zUDVGd2pjb3ktOHJWUVB5bm40QkpOcUMxek5ZM0VtRzVfdXRIaTBaNTY2V2d2R211RXlkY2JMeWMyaVh5Yktka3pCa19Ud1ZuVVAzUERCYlV4b3A1YVh0TUJ3V3d6M0twTnNwakFhemJ1Wjg5QnkzeGRJaEFxYUNxcEg3MWJFbWhyTjhGc2tmSUlmS3k2?oc=5",
+    "published": "Thu, 16 Jul 2020 07:00:00 GMT",
+    "matched_query": "wrongful arrest settlement police million",
+    "status": "needs_review",
+    "detected_at": "2026-12-20T03:53:41.174944Z"
   }
 ]
