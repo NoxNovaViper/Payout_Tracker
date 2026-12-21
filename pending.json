@@ -8008,5 +8008,25 @@
     "matched_query": "wrongful arrest settlement police million",
     "status": "needs_review",
     "detected_at": "2026-12-20T03:53:41.174944Z"
+  },
+  {
+    "id": "cc2cd3bb21",
+    "headline": "$260 million: Chicago is paying out the largest settlement ever for police misconduct after one detective led 17 wrongful convictions - Audacy",
+    "detected_amount": 260000000,
+    "source_url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNTVpSVmkwcW1Db2VScWlxNUc4aHlibHExY3o2d0RyajJ4c2tVMmllX0d5VFFrZ0xMWVByWE9KTlUxcTdzOFU4WXVfUWxWLWNEQkxPOE93Vml2NW80OXRpYjJlcVMwMEgyOFlyM0pEYlE3RTBwel9hcTFURGM2TFhKam9EdnBaZjJoR2M5dDl2a3poV0lBY1BEWUo1a2VtR09qcXVSMTYxWGtiUE9oS1NaRG0xTjROMFhOYkV6LXpMUk5WSGJEdlp0QVNsTThrdURxUXFIX2FWUVdaTEVnY0tRYVFpNVp3VjZOS3FFNk5ONjI0YTZCYWpEb3dwNl9Ld2dPVWRyTGVPNFBydw?oc=5",
+    "published": "Fri, 18 Dec 2026 19:42:05 GMT",
+    "matched_query": "wrongful conviction settlement police million",
+    "status": "needs_review",
+    "detected_at": "2026-12-21T04:18:57.273522Z"
+  },
+  {
+    "id": "609472b0f1",
+    "headline": "Woman wrongfully convicted of murder receives $29.5M settlement from Las Vegas police - KBTX News 3",
+    "detected_amount": 29500000,
+    "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQVFadzRiQ2lTeEpEUGhVbHhadDlDOUNmenl4MmtNVjVjMktmNnVoZDY3Vm1sVWJJcWxQWUk1WTVqM1M0bzlKTHpfZENCb3o1OUVzY1FqQmFOSjBKbVdtZGZoekl2NzhHQkU1WURuNTJ6WFB4QzZzMTZLMmZDS3VfMHhBaXd5Vk04T3UyYlpxa0MtN19TTG9yd1Zpc25QdmV2QllIUjJsU3U5Z2w4dFpnXzZTOEY?oc=5",
+    "published": "Tue, 06 Oct 2026 07:00:00 GMT",
+    "matched_query": "wrongful conviction settlement police million",
+    "status": "needs_review",
+    "detected_at": "2026-12-21T04:18:57.273636Z"
   }
 ]
