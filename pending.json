@@ -8028,5 +8028,45 @@
     "matched_query": "wrongful conviction settlement police million",
     "status": "needs_review",
     "detected_at": "2026-12-21T04:18:57.273636Z"
+  },
+  {
+    "id": "eaa1b947d2",
+    "headline": "Thomasville settles whistleblower lawsuit alleging police misconduct for $550,000 - WALB",
+    "detected_amount": 550000,
+    "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSjJRamlGQi1sMjNyY2diT0JnZzlnZHNVZTZ6WGdjLUZBZjQ1RmRCRVdaV1NobzhjdzFTYnd5bTZYR0Nzc1ZkcTFXRzZ5dTB3VU1teUx2ZXM3UUM3RU5XWW5jcFd6TjFmYkc4ak4zWTBsY1lsbnB2azdRbzRwbzVqVTl0MHV0LW9kV1NiR0cyMW1ibXZOdnlwR1JBWnFBMW5vTzJWN2RwekZucll5?oc=5",
+    "published": "Tue, 22 Dec 2026 16:24:00 GMT",
+    "matched_query": "police settlement million lawsuit",
+    "status": "needs_review",
+    "detected_at": "2026-12-22T18:50:17.521049Z"
+  },
+  {
+    "id": "ab90361f4d",
+    "headline": "OC Judge Overturns $2.9 Million Verdict in Santa Ana Police Retaliation Lawsuit - Voice of OC",
+    "detected_amount": 2900000,
+    "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPT0RFZEhRREFua3dGeXZJQWZHZUwwWkVXLWVFLTZtR2cxbVBiVC1RcHNKaFRXNDJqd01CZEJ2ZUFNTFN3ZHpTVjhLbkMxZ0g1SjV4dlpaSmc2Z1U0SDhPLS01aVgySGY5VkppTlJ6c0JDTERkWHEtRjR0c2VHZkJuTEpOZG92RER4OUpZeThJNGZHdmdfempfcVhLSjJNSjdkTTBnXzg4aTR5T2FSY0E?oc=5",
+    "published": "Tue, 21 Apr 2026 07:00:00 GMT",
+    "matched_query": "police settlement million lawsuit",
+    "status": "needs_review",
+    "detected_at": "2026-12-22T18:50:17.521266Z"
+  },
+  {
+    "id": "1ef4dcdf93",
+    "headline": "La Palma ordered to pay officer $8.4 million after losing reverse discrimination lawsuit - The Event News Enterprise",
+    "detected_amount": 8400000,
+    "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWFlCUG4wTG1CV01vaHNvYkJ3Yk1aYXFmV1R6MjFQeFllTGZ5Q01ZVXRFcGhPdFVCQXk0RkZ0MjZpOGdMQ0NLUlJrYTVwMUR2QzRqTFNtS2NGYTEyR2JZb2FiUW43RHVRaTJ0YzJKMWpIRWpDdzdna3pVQjdWdmJHeG1JWnh3UzBvNkJjMHdFNUtZOFE1cEZmMTBNRmJNMG81aDNTV0tNT0NnT2tfaU1pdkNSSE5sTDFOMEh6dDRB?oc=5",
+    "published": "Thu, 09 Apr 2026 07:00:00 GMT",
+    "matched_query": "police settlement million lawsuit",
+    "status": "needs_review",
+    "detected_at": "2026-12-22T18:50:17.521291Z"
+  },
+  {
+    "id": "80d78fe401",
+    "headline": "$260 million: Chicago is paying out the largest settlement ever for police misconduct after one detective led 17 wrongful convictions - Audacy",
+    "detected_amount": 260000000,
+    "source_url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNbmRKd0JNWnVuYlhUQURMZHJ1eTNSR2lZNWhfSE5YQ2VrLWpQaFNQa3YwVnNYSnlFWE03bjR0cGh2cHZpNXV6MDBKTmh3U0xDQ1pFT0J5TmdsamdzZGNjTG9kRWp2c3ZUOFhSQWpfWjE2Wi1jbVd3b2t4aVNPMV9WQ1hESlF2OXlCTUtab2pLUWpDSEVBRzNiZnN1SnlYNGZmd0UwNWtwUGhuZDFzYjNQWWh6YkdER3BiLWdnUnllNW5HcDJaajNVYlAzcm5zZ25nYjZFY1BXaS15ZGpQbTluYnJSc1RTd20xNTB1T2pqSTBUbDBGU2piOTcwOWpETWVKOENv?oc=5",
+    "published": "Fri, 18 Dec 2026 19:56:37 GMT",
+    "matched_query": "wrongful conviction settlement police million",
+    "status": "needs_review",
+    "detected_at": "2026-12-22T18:50:20.712470Z"
   }
 ]
