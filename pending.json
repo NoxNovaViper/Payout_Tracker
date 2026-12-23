@@ -8068,5 +8068,25 @@
     "matched_query": "wrongful conviction settlement police million",
     "status": "needs_review",
     "detected_at": "2026-12-22T18:50:20.712470Z"
+  },
+  {
+    "id": "8b625020f2",
+    "headline": "Las Vegas woman receives $1.5M in state settlement over alleged police rape - KOB 4",
+    "detected_amount": 1500000,
+    "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNM19icWpTRlpZWmpjRlJDbWgxaXRLaWt5N0taMkdwazB3ZXZuVGhpUEdGRXp3Qk5fNkVEZUtpNlgxRnh0UG01NXZvb29YclJwQ0dRdnZhTlE0R3dLWFkwNlkwd1F1QlFUbG5HTUhYdC00QkNXOHJkaE04eHBJUEZTMzFWaVpUNExKOEdlV3pjLU4zcURROHpPVmZIR2R6aTEtNUxkNEpMMVR0UQ?oc=5",
+    "published": "Wed, 19 Aug 2026 07:00:00 GMT",
+    "matched_query": "police settlement million lawsuit",
+    "status": "needs_review",
+    "detected_at": "2026-12-23T04:59:38.128916Z"
+  },
+  {
+    "id": "07d4ee275f",
+    "headline": "Family of Portsmouth man killed by Staunton police seeks $30 million in wrongful death lawsuit - WTKR",
+    "detected_amount": 30000000,
+    "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZ3RvTlY5WWVVVXdOWnpqQzhIZFdsZWw5SVpWN1dzSlo4Q3Z5a2hJc3l0aFZYLU9vN1VsNXN1b0Ztc1N3b1E2MnhOTGRSOC0zUEdFcGVYaF9ndFNTV2E3YUU3TXFjTG9vMGg2V3AyQmxHREtKSVVGNDVRWUwtSzVkbGJxMFNzNjU4U0NxSU1hUTUzRTNoclFVVTBNS2NscVFMcDlJb3pNODVDdG43TXlacDBqRzRhazd5cjFNcDROWTJ3aHVsQ2xwZF91Rk83ZmVEbkxEQlE3Y3g3N3dnU1VwOA?oc=5",
+    "published": "Tue, 22 Dec 2026 23:06:13 GMT",
+    "matched_query": "police shooting settlement family million",
+    "status": "needs_review",
+    "detected_at": "2026-12-23T04:59:42.918584Z"
   }
 ]
