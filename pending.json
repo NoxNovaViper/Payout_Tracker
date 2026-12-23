@@ -8088,5 +8088,15 @@
     "matched_query": "police shooting settlement family million",
     "status": "needs_review",
     "detected_at": "2026-12-23T04:59:42.918584Z"
+  },
+  {
+    "id": "1b28b1558e",
+    "headline": "Grandmother seeks $5M in lawsuit against Conyers officer after mistaken identity arrest - WSB-TV",
+    "detected_amount": 5000000,
+    "source_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNT0lfS2xHYVpORzd2T2wta0g5bFJLampnNWlzODI1aGlQWTlxYmJXRExfaEN4YjVPa09hVVluaDFLQU94bnh4T3Y5UEZ2dms3dmdPNC1HZmxrSzQyUkZ3dnBSY1RaWHpibTBDS3BxUzVlb0NmRlZfTzFqMElvRFZMcTJXOWtWZHlYWXVfaVRWMG9qT3BWcnk4cnZHVUt6aXl3YVNBaU1hSVp0REQ0V0ZNS0VYekxUa1ZVNVgtZUJzcUl5N2ItUF9vNmMwZnBaMmIybVZ3TmdHd3lPaTRId2NfTjJxTlJNd9IB-gFBVV95cUxNYnNVaWwxRkRKMnhSSEFUTk5ZbUhRc0NLQWJPekRkRENGd19oMG00TjlVZkJMZVp0Q056T05CYjF0aUYtazd5UUxuUnJWV1FiSGtFdWFMZmdNajNvVnpRQ2NrUkFvWThUM3RZbGxDNm9kc25tZUtGTU1qU3BBUS02X2lmYnJ4YjBfajJ4NkJuVFNCZ1ZrUFIxMzNxQ0wwMTNCNmprYU1oLUtJdGRFM3ozUHR2T3NaNUNLRFdLZnFhblVrcnJvS0RWRDR5ZWp0bXVJbUF0NFVSZW9nN0NPZjFOM25xNUt3WmR0NFlyVWtBMllORnFXdmVMbGx3?oc=5",
+    "published": "Wed, 23 Dec 2026 13:22:44 GMT",
+    "matched_query": "police settlement million lawsuit",
+    "status": "needs_review",
+    "detected_at": "2026-12-23T18:43:59.675669Z"
   }
 ]
