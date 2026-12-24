@@ -8098,5 +8098,25 @@
     "matched_query": "police settlement million lawsuit",
     "status": "needs_review",
     "detected_at": "2026-12-23T18:43:59.675669Z"
+  },
+  {
+    "id": "7eb2605ff5",
+    "headline": "$1.3 million: Chico settles another lawsuit involving former police officer - mynspr.org",
+    "detected_amount": 1300000,
+    "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQLXduTkZ2Q29KcGhQdFVSYXpOczBjd2c0Yjc4bmJZRkR6aWhEaFZDcWlPb2xpeGtWaWlId0Nxd3hJaXQ1ckVCU29rOVVmUzg1TFUtTWlyZEtLOUtuaHVjN1p0SzVRcFRFWjNCRjgtTmQ3MGxyTXFHbEdCX1dGbFVxWVZ2eWM5eW1yRGVDdXA5QWNQeGRUVmtFWWV6cjN4amRtaUVhMkY0MG5HUlQwY25Dd2VR?oc=5",
+    "published": "Thu, 24 Dec 2026 00:31:00 GMT",
+    "matched_query": "police settlement million lawsuit",
+    "status": "needs_review",
+    "detected_at": "2026-12-24T05:07:02.447614Z"
+  },
+  {
+    "id": "7975923680",
+    "headline": "Staunton Police Shooting: Widow Files $30M Lawsuit - Hoodline",
+    "detected_amount": 30000000,
+    "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRFMyQmNuTnJsWlUwY2V4cUVRUEhpdTVtMGM0REwzNUltT0FjdjRvemZHRER5aGJHMWMwR2hDX1lKYzZKdXJYUzNlVnNGekNIUTBZdlh1QUpEalZXcDB2MU9ENVBXTUQydy1WRFVhb3hSLWV5NmUzaGFodGNLMXVuV2tVYzBtSW9rVVowSUVIM3c4emprVGZMbl9HTE44ZC1LdzVCb0JB?oc=5",
+    "published": "Wed, 23 Dec 2026 20:22:51 GMT",
+    "matched_query": "police settlement million lawsuit",
+    "status": "needs_review",
+    "detected_at": "2026-12-24T05:07:02.447662Z"
   }
 ]
