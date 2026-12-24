@@ -8118,5 +8118,15 @@
     "matched_query": "police settlement million lawsuit",
     "status": "needs_review",
     "detected_at": "2026-12-24T05:07:02.447662Z"
+  },
+  {
+    "id": "83f2adf523",
+    "headline": "$260 million: Chicago is paying out the largest settlement ever for police misconduct after one detective led 17 wrongful convictions - Audacy",
+    "detected_amount": 260000000,
+    "source_url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOOENqeVV2a3pjbk0ySXpyMnVwVFhoamoteVc4azRBNWJzSWd4RVlGNW5obG5oU0ppUmtuNGFYUG9nWjd0SEJCQzJNLXRZa2lUVFEtMGhmRTVXUnFhVndDMnBoWHdXZFZzNGxsSU1jOXJyVUpsQkxweS1rS2JjdmEzN3ByZjItdWhBcUVyYmY5ZGhmVmlncmZ5bWtTX2s3WkJJeklxZVYxR2Z5N1J2czhEMEF2R2g2SThjcjhyb05NYS1SOEU0Wkk5aDhzc3lpd3hXOE9UU2NNWERkR3FtRlpPbFd0MEJqXzMyTFAzc3M4Z1ZTanQtcEhvOXUwQ0FCZ1V3bVA4R2RqUno?oc=5",
+    "published": "Thu, 24 Dec 2026 07:59:59 GMT",
+    "matched_query": "wrongful conviction settlement police million",
+    "status": "needs_review",
+    "detected_at": "2026-12-24T18:22:39.661692Z"
   }
 ]
