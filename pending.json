@@ -8128,5 +8128,25 @@
     "matched_query": "wrongful conviction settlement police million",
     "status": "needs_review",
     "detected_at": "2026-12-24T18:22:39.661692Z"
+  },
+  {
+    "id": "e4b73f4399",
+    "headline": "Police respond to $5 million lawsuit over Georgia grandmother\u2019s false arrest - WSB-TV",
+    "detected_amount": 5000000,
+    "source_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNamN1SXYzajJEZ1hVZVdYd2E4dGhUQ3Zfb1M2SXNRU3BPbmxSR3NWRDlvengtQ1A3V0NxUXU2WldzQXljYjBBTE5uNHRRcjVZdGlzbWdaTFV3dHhOWmVQdVppVXBIbTBhVWo2WnQ4Z09fbUNpTVducExmcUNzcmtRMGg4QzRXY01HRU1XZFMtNkk3X1VISWEtZUxXUVNpYVZ2RzM5b0VNNVBGNVVvMGRVOE1yd2Q4SEhwb1p2OV9zbnRwVWY5WHJCQmZOTG1OanhMNHM3UFR4X1VTeXVpMFFnRUt30gH2AUFVX3lxTE9FMmFpcVpRMFgyVXFVQUp0R1NONVN3ekROaXVHTGRLcmRkU1RhN3dTUkZsdGxhX2wzRTAxMGZ6anljaldzTXlUcnc1N2pKNXpncUI5bHdzc19adG1QbE9jMkYwNzNNd3p6cnp2NFgyd29nS3FNck4zTURiOGdBMHRkaVBTUkhjTGQ4ckdTSzlNX3NKX2IteERtZGxEb0kxUE5OQTFROUR0bk4tVzRpVFE2eUxzaUdJVUVDNkoyMENfcHMtY1puRGRLTXVXMEJCXzREOTVtemRYdGhEb1JMLXo3OUFGdWU5V3hrWUFhZWNIVkdGdlhiZw?oc=5",
+    "published": "Thu, 24 Dec 2026 19:39:25 GMT",
+    "matched_query": "police settlement million lawsuit",
+    "status": "needs_review",
+    "detected_at": "2026-12-25T04:53:20.843172Z"
+  },
+  {
+    "id": "ccfddbd620",
+    "headline": "Woman wrongfully convicted of murder receives $29.5M settlement from Las Vegas police - fox10tv.com",
+    "detected_amount": 29500000,
+    "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZ0pZUnFHLTdxaHBqTVBlSDhEdjZaZWNCVkJLV2VoZ0d5TEU4a2lMQXluTkI0RUM2ZzBtS2FlNTBQSDdHWDlZWnNjdkRVWW5jV0JqR2wzNnpvYnFTT2l6QnBWSFJVR0tSSG9fTHFjNEJsbWtaYTc5SWlhaDAzVUpFQkx1N1gweVdBcHhmU3ZVSzFPcDZ6VmptOHVyTWJKTF9sMHBqZGlCd3g5MlZfX3VNY2xOVFNLdjdJ?oc=5",
+    "published": "Tue, 06 Oct 2026 07:00:00 GMT",
+    "matched_query": "wrongful conviction settlement police million",
+    "status": "needs_review",
+    "detected_at": "2026-12-25T04:53:23.933745Z"
   }
 ]
