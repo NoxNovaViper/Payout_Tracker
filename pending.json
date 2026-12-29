@@ -8188,5 +8188,15 @@
     "matched_query": "police settlement million lawsuit",
     "status": "needs_review",
     "detected_at": "2026-12-29T06:09:23.747604Z"
+  },
+  {
+    "id": "cc770c8f6c",
+    "headline": "BLM Protesters Victimized by New York City Police Win $13 Million Settlement - Truthout",
+    "detected_amount": 13000000,
+    "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQU3BzT1lUQ0xaenBpWjV6QzYzWDdYMFpQQXVHeERhUkRPMHY5eGU4bkwxSjdQbFpQRjZwb2FXV0tidlh3UW9DbVlIYjJTdHBOQnliSzhIRDFTelQtZUhraEdBalViZ0ttVkc5QWFYV2ZYVl9NQl8yZHhPUTdoRUxJU1ZXUHNGUWcxRzdyREhkZzNPNkt3NkpfdDlXTTB5Q2lTazRfZDBxc2Fjdw?oc=5",
+    "published": "Thu, 20 Jul 2023 07:00:00 GMT",
+    "matched_query": "wrongful arrest settlement police million",
+    "status": "needs_review",
+    "detected_at": "2026-12-29T19:40:28.742393Z"
   }
 ]
