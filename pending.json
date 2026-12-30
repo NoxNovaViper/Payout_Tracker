@@ -8208,5 +8208,25 @@
     "matched_query": "police shooting settlement family million",
     "status": "needs_review",
     "detected_at": "2026-12-30T05:14:36.463694Z"
+  },
+  {
+    "id": "3e12defe3d",
+    "headline": "Jury awards $12M to N.Y. police sergeant in lawsuit over Sig P320 discharge - Police1",
+    "detected_amount": 12000000,
+    "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdEdjRlM1c3JDZjN2Ykh4Z0wwUFpmMkE0eElHN1VMaVFHTVlHNG42cGFTX3RUVHptV3ZqN0l5RWxzS2gxeE95Z3NxelhzN2V4QlJFZGJTemlEYzNZT2h1Mll0U05SQmRxd0VKQk12bWFSbU55WERlbG9RWnZzVzJYRGRmdDQ5QUMzNkxYNVI3V0NfOXZrV3FBZDJXT2ZmY2NCV0FNOHlR?oc=5",
+    "published": "Wed, 30 Dec 2026 16:35:36 GMT",
+    "matched_query": "police settlement million lawsuit",
+    "status": "needs_review",
+    "detected_at": "2026-12-30T23:22:47.024302Z"
+  },
+  {
+    "id": "e944985474",
+    "headline": "Family of teen killed by officer plan to file $100M wrongful death lawsuit - WSB-TV",
+    "detected_amount": 100000000,
+    "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNaXd5LUdaQS0tNGFDb3B2d19pSkVkb2JrNjdEYU5yWW41UkZfY0JYMkF6anJ5T2xLMExuaHRRdHQxdGRfaUFOQ21tdktHYjd3YzM2SHMzcHVBem1WeVdWZlhCaXEyS1NmTk9DaVNEQnBYb2VzN1JSdXZwZFFocTQwWlVNT29uYy1zMUFpbGg2RUg1VGpyMlZDREtYdW42NWFNeEphUE9OWjcyQl82cEFMd0ZmRHdyTWkwTzNBcWFZTzFJRDBCaGpoUkowSjRLZEl1ZkFJZTlHekk?oc=5",
+    "published": "Thu, 10 Dec 2026 08:00:00 GMT",
+    "matched_query": "police shooting settlement family million",
+    "status": "needs_review",
+    "detected_at": "2026-12-30T23:22:51.728928Z"
   }
 ]
