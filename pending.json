@@ -8228,5 +8228,15 @@
     "matched_query": "police shooting settlement family million",
     "status": "needs_review",
     "detected_at": "2026-12-30T23:22:51.728928Z"
+  },
+  {
+    "id": "3cbe930075",
+    "headline": "San Antonio City Council approves $102M police union contract - San Antonio Report",
+    "detected_amount": 102000000,
+    "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSElzTmZrSEMyQ0lGczlQcEY1ckxlcmM5T0hwZkFmdXFIVlFJeVRPYlhianl2U2dWX3RObmZHN19NU011Qkhwc1FZdXpHRWFPSkR5OXgwdWVKQmpkbzRydFdWQTBwUGMxdWVDRjJ3YVBKemNLYTdOYkZxYU8wdHc4d1FXa3g4VHUwbERFNDBvODl4S3Y1?oc=5",
+    "published": "Thu, 10 Sep 2026 07:00:00 GMT",
+    "matched_query": "city council approves police misconduct settlement",
+    "status": "needs_review",
+    "detected_at": "2026-12-31T05:17:31.986559Z"
   }
 ]
