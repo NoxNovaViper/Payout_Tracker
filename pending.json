@@ -8248,5 +8248,25 @@
     "matched_query": "city council approves police misconduct settlement",
     "status": "needs_review",
     "detected_at": "2027-01-01T05:40:28.961867Z"
+  },
+  {
+    "id": "02872d42e8",
+    "headline": "Pittsburgh City Council approves $90,000 settlement to man claiming police used excessive force - WPXI",
+    "detected_amount": 90000,
+    "source_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWlB3NkRIVm85UHl1c1pHSnF1MjZFUjNLZDdBclZjOHFwOFhXWV9fUlI1V1ZQQXVkVHkwcjFrWFNLa29ybVNBOXpObDNoVmo2MEVXRjdVREw0OXYxNFVmemk4S1NKMHdodnZtWWYyRUJrV051ZmNfcHBpczdibjB1TGhSX1h5c0xNSm5UYkFrSEdpRlFXeTd5Wm84c2VCX0dyNl9FT3RrT2t3RE5DblZvS2h3Qk9Wb1VCck91RkFCVFE3MnZ2bHB0VkFqUV8zeDUyRXhPbm5JRDQ4RTZEY2xEakU0bnLSAfgBQVVfeXFMUEQ0UjRmMEI1YWdUdWpCSDR1TzFKQzB6aHFRRXBlbW9lWXJXSl9TMldGSkhFRHE1Ymo2eThzY0JOWnd6VTVtMk1yUUhRV1pqbEZUclVvbHdJVDdKOTVOdWNhTk1KT1o3SnZPUUwyOEFObVRkVDZ6YjkyeUU0LXU5SUIzREhUTURDbEtNWDFSV2VKNXA0WGxFUDcwME5TMHdGNHNGQTh2UjF0VTVLa21ONHdoMmV3UmU5b09WVmFyc0R6OG9rOXhSYm1qWFRyODB5bjg1bkRFYk1teUVfam83VG5lbEJZUWl1OFdGUXhMOFJSSEVnSGZBeDQ?oc=5",
+    "published": "Tue, 10 Jan 2023 08:00:00 GMT",
+    "matched_query": "city council approves police misconduct settlement",
+    "status": "needs_review",
+    "detected_at": "2027-01-02T05:04:21.212280Z"
+  },
+  {
+    "id": "9bc0da0f88",
+    "headline": "City insurer settles for $3 million in 2021 Waterloo officer-involved shooting lawsuit - InsuranceNewsNet",
+    "detected_amount": 3000000,
+    "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdG4xQkNqVTZjamZRS3NndUpFc1h4dk1EZnN3OTlNYUk1N0E2SVJVNjJfQ3AxUGVLZlRGZ0lrN3dNR3VHRl9hVlBZRV9HZGVYY2FXc1ZOX3gtbUh1Y1A4NEFYWjBrek5iNzc4ajFPTjVnMUdxMTE2dHEwTWxlTGNzTU5uWG1pV2pvQTFzU2x5NER2ampXeFd3aTBPNkVaMUFYT1kxeHpoZFJJa1Bza0E1Q0w3bTdlZkJkUWIxdjRpWVM?oc=5",
+    "published": "Thu, 10 Sep 2026 07:00:00 GMT",
+    "matched_query": "police shooting settlement family million",
+    "status": "needs_review",
+    "detected_at": "2027-01-02T05:04:24.563419Z"
   }
 ]
